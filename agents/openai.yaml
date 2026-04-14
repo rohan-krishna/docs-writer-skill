@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Writer"
+  short_description: "Write polished technical documentation"
+  default_prompt: "Use $docs-writer to draft or revise this documentation in a clear, Laravel-inspired style."
